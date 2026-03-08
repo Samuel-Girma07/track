@@ -1,0 +1,22 @@
+# TRACK - Hand Gesture Mouse Controller
+# Python Dependencies
+
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+Pillow>=9.0.0
+
+# System tray and UI
+pystray>=0.19.0
+
+# Hotkey support
+keyboard>=0.13.5
+
+# Optional: for .exe packaging
+# pyinstaller>=5.0.0
+
+# Development dependencies
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
